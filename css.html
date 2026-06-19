@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CSS section of my Full Stack Development ePortfolio - styling the web with working examples." />
+  <title>CSS | Full Stack Development ePortfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="assets/css/style.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><i class="bi bi-code-slash"></i> My ePortfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== PAGE HEADER ===================== -->
+  <header class="page-header text-center">
+    <div class="container">
+      <h1 class="display-5 fw-bold"><i class="bi bi-filetype-css"></i> CSS</h1>
+      <p class="lead mb-0">Cascading Style Sheets — the language that styles the web.</p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+
+    <!-- ---------- EXPLANATION ---------- -->
+    <section class="mb-5">
+      <h2 class="fw-bold mb-3">What is CSS?</h2>
+      <p>
+        <strong>CSS (Cascading Style Sheets)</strong> is the language used to control the
+        <strong>presentation</strong> of HTML — its colours, fonts, spacing, layout and animation.
+        While HTML provides the structure, CSS decides how that structure <em>looks</em>. Separating
+        content (HTML) from presentation (CSS) keeps code clean and easy to maintain.
+      </p>
+      <p>
+        CSS works with <strong>selectors</strong> and <strong>declarations</strong>. A selector targets an
+        element, and the declarations inside the curly braces set property/value pairs. For example,
+        <code class="inline">p { color: blue; }</code> makes every paragraph blue. The word
+        "cascading" means rules flow down and can be overridden by more specific ones.
+      </p>
+    </section>
+
+    <!-- ---------- CODE + RESULT ---------- -->
+    <section class="mb-5">
+      <h3 class="fw-bold mb-3">Working Example 1 — Styling a box</h3>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <span class="demo-label">The CSS code</span>
+<pre class="code-block mt-2"><span class="tok-com">/* select the card and style it */</span>
+.profile {
+  background: <span class="tok-str">#4f46e5</span>;
+  color: <span class="tok-str">white</span>;
+  padding: <span class="tok-str">1.5rem</span>;
+  border-radius: <span class="tok-str">1rem</span>;
+  text-align: <span class="tok-str">center</span>;
+  box-shadow: <span class="tok-str">0 8px 20px rgba(0,0,0,.2)</span>;
+}</pre>
+        </div>
+        <div class="col-lg-6">
+          <span class="demo-label">The live result</span>
+          <div class="demo-box mt-2">
+            <!-- Inline style used here so the result is self-contained on this page -->
+            <div style="background:#4f46e5;color:#fff;padding:1.5rem;border-radius:1rem;text-align:center;box-shadow:0 8px 20px rgba(0,0,0,.2);">
+              <h5 class="mb-1">Jane Developer</h5>
+              <p class="mb-0">Full Stack Student</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- FLEXBOX / GRID ---------- -->
+    <section class="mb-5">
+      <h3 class="fw-bold mb-3">Working Example 2 — Layout with Flexbox &amp; Grid</h3>
+      <p>Modern CSS lays out pages using <strong>Flexbox</strong> (one-dimensional) and <strong>Grid</strong> (two-dimensional). These boxes below are positioned purely with CSS layout.</p>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <span class="demo-label">Flexbox (display:flex)</span>
+          <div class="demo-box mt-2">
+            <div class="flex-demo">
+              <div>1</div>
+              <div>2</div>
+              <div>3</div>
+              <div>4</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <span class="demo-label">Grid (display:grid)</span>
+          <div class="demo-box mt-2">
+            <div class="grid-demo">
+              <div>A</div>
+              <div>B</div>
+              <div>C</div>
+              <div>D</div>
+              <div>E</div>
+              <div>F</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- ANIMATION / HOVER ---------- -->
+    <section class="mb-5">
+      <h3 class="fw-bold mb-3">Working Example 3 — Transition on hover</h3>
+      <p>CSS can also animate. <strong>Hover your mouse over the square below</strong> — a CSS <code class="inline">transition</code> smoothly rotates it, changes its colour and turns it into a circle. No JavaScript involved.</p>
+      <div class="demo-box d-flex justify-content-center align-items-center" style="min-height:160px;">
+        <div class="box-anim" title="Hover over me!"></div>
+      </div>
+      <div class="alert alert-info mt-4" role="alert">
+        <strong>How it works:</strong> The <code class="inline">.box-anim</code> rule sets a
+        <code class="inline">transition: all 0.4s ease;</code>. When the <code class="inline">:hover</code>
+        state changes the <code class="inline">transform</code>, <code class="inline">background</code> and
+        <code class="inline">border-radius</code>, the browser animates smoothly between the two states.
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-1">CET138 Full Stack Development &mdash; Assignment 1 ePortfolio</p>
+      <p class="mb-0 small">&copy; <span id="year"></span> Student Portfolio. Built with HTML, CSS, Bootstrap &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
